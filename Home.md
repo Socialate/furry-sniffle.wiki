@@ -17,4 +17,4 @@ Version 2 of the application has some added features to make the application mor
 #### "4 + 1" View Model
 Our application will be described in terms of the '4+1' view model, which mainly has five viewpoints but in this document, we are going to describe 3 of the views the rest can be easily understood by looking at code and the application tree itself.
 
-#Logical View
+##Logical View

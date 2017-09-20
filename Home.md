@@ -25,6 +25,8 @@ Our application will be described in terms of the '4+1' view model, which mainly
  
 The Socialate platform is divided into layers based on the N-tier architecture. It has three main layers, namely: the Client/Presentation layer, the Business Layer and the Technical Services Layers.
 
+[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/ClassDiagram.png|ALT TEXT]]
+
 ###### CheckEmailActivity
 Checks if the entered email matches the known Email pattern
 ###### RegisterEmailActivity
@@ -43,9 +45,14 @@ Provides a UI for users to reset their password, by filling in an email field, i
 Provides a UI for users to view profiles and/or edit it if it's theirs.
 
 #### Implementation View
+[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/Component.png|ALT TEXT]]
+
 The application features one main package and other packages are imported with the assistance of Gradle. For more information view the source code and file structure
 
 #### Deployment View
+
+[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/Deployment.png|ALT TEXT]]
+
 As seen in the figure our mobile application is deployed on an Android device which then communicates with the server in order access the data.
 
 #### Scenarios

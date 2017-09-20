@@ -1,20 +1,58 @@
-# Welcome to the furry-sniffle wiki!
-## Project Document
+#  **Socialate**
+## Software Design and Architecture Document
 
 ### What are we doing in our project?
-In this project we are creating an android application that helps people find the best places of entertainment and restaurants, especially when they're new to the place.
+In this project, we are creating an android application that helps people find the best places of entertainment and restaurants, especially when they're new to the place.
 
 #### How the application works
 Allows users to create their own personal accounts. Users can see and search all the places of entertainment and restaurants in the area they're in, and they can choose their best option after reading the description of the place(s). The user will be given directions to the place. Users can also add a newly discovered area and upload a photo of the place with some description.
 
 #### Overview of sections completed
-So far we have the login, sign up and add area features are working. The user can create a new account, following our signup flow which will validate username so that each username is unique, then it'll allow the user to create a password if an account doesn't exist for the username. If the username exists, the user will have to login.
+######Version 1
+So far we have the login, sign up and add area features. The user can create a new account, following our signup flow which will validate username so that each username is unique, then it'll allow the user to create a password if an account doesn't exist for the username. If the username exists, the user will able to login.
 
 After successful login, the user will be taken to add area screen. The user will be able to upload a picture of a newly discovered area, fill in some details about it and then submit.
 
-Version 2 of the application has some added features to make the application more usable. Now a registered user has the option to reset their password should they happen to forget it or feel like changing it. A registered user now has the ability to update their profile information as well as view profiles of other users by clicking their name. A registered user can now view an area they added or an area(s) added by other users, and they can like or comment on an area.
+######Version 2
+Version 2 of the application has some added features to make the application more usable. Now a registered user has the option to reset their password should it happen that they've forgotten it or feel like changing it. A registered user now has the ability to update their profile information as well as view profiles of other users by clicking their name. A registered user can now view an area they added or an area(s) added by other users, and they can like or comment on an area.
 
-#### "4 + 1" View Model
-Our application will be described in terms of the '4+1' view model, which mainly has five viewpoints but in this document, we are going to describe 3 of the views the rest can be easily understood by looking at code and the application tree itself.
+***
 
-##Logical View
+## "4 + 1" View Model
+Our application will be described in terms of the '4+1' view model, which mainly has five viewpoints but in this document, we are going to describe 4 of the views the rest can be easily understood by looking at code and the application tree itself.
+
+#### Logical View
+ 
+The Socialate platform is divided into layers based on the N-tier architecture. It has three main layers, namely: the Client/Presentation layer, the Business Layer and the Technical Services Layers.
+
+###### CheckEmailActivity
+Checks if the entered email matches the known Email pattern
+###### RegisterEmailActivity
+Registers an entered email to our service.
+###### LoginActivity
+provides a UI that enables the user to sign into the system.
+###### CreateProfileActivity
+Provides a UI for the user to create their profile, by filling in the necessary fields and then pushes these changes to the database.
+###### AddEntertainmentActivity
+Provides a UI interface for users to enter the details of an entertainment area and pushes this Entertainment object to the database.
+###### Entertainment
+Provides getters and setters required to make up an entertainment area object
+###### ResetPassword
+Provides a UI for users to reset their password, by filling in an email field, it then sends a password reset request to the server, which in turn, triggers a reset password email to be sent to the user.
+###### ViewEditProfile
+Provides a UI for users to view profiles and/or edit it if it's theirs.
+
+#### Implementations View
+The application features one main package and other packages are imported with the assistance of Gradle. For more information view the source code and file structure
+
+#### Deployment View
+As seen in the figure our mobile application is deployed on an Android device which then communicates with the server in order access the data.
+
+#### Scenarios
+This section is described with the help of our user stories that are listed in our project on taiga.io
+
+
+
+     
+
+

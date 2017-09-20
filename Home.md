@@ -42,7 +42,7 @@ Provides a UI for users to reset their password, by filling in an email field, i
 ###### ViewEditProfile
 Provides a UI for users to view profiles and/or edit it if it's theirs.
 
-#### Implementations View
+#### Implementation View
 The application features one main package and other packages are imported with the assistance of Gradle. For more information view the source code and file structure
 
 #### Deployment View

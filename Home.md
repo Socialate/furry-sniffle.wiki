@@ -15,7 +15,7 @@ So far we have the login, sign up and add area features. The user can create a n
 After successful login, the user will be taken to add area screen. The user will be able to upload a picture of a newly discovered area, fill in some details about it and then submit.
 
 ###### Version 2
-Version 2 of the application has some added features to make the application more usable. Now a registered user has the option to reset their password should it happen that they've forgotten it or feel like changing it. A registered user now has the ability to update their profile information as well as view profiles of other users by clicking their name. A registered user can now view an area they added or an area(s) added by other users, and they can like or comment on an area.
+Version 2 of the application has some added features to make the application more usable. Now a registered user has the option to reset their password should it happen that they've forgotten it or feel like changing it. A registered user now has the ability to update their profile information as well as view profiles of other users by clicking their name. A registered user can now view an area they added or an area(s) added by other users, and they can like an area.
 
 ***
 

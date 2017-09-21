@@ -1,4 +1,5 @@
-#  **Socialate**
+[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/Screenshot_3.png|ALT TEXT]]
+
 ## Software Design and Architecture Document
 
 ### What are we doing in our project?

@@ -20,6 +20,8 @@ Version 1.1 of the application has some added features to make the application m
 ###### Version 1.2
 This release of the application has some exciting features that make using the app more engaging. Facebook and Google sign-in have now been added. Registered users can also write comments about an entertainment area, view other users' comments, like comments and delete their own comments. The application now features a simple search to help users locate their favorite areas. With the help of Google APIs, users can now locate their selected entertainment area on a map and get navigation assistance.
 
+###### Version 1.3
+This release of the application has some great features that make using the application more exciting and preference favoring to the user! Users can now see a summary of the description of each area in the Main Page view together with the average 'rating'. For those who don't want to go to a far distant restaurant or entertainment area, we now provide an option to only view areas within your preferred proximity. Users can now share an area via any provided third-party medium(eg. WhatsApp) with anyone! A bookmark option to save an area is now also available.
 
 
 ***
@@ -31,7 +33,7 @@ Our application will be described in terms of the '4+1' view model, which mainly
  
 The Socialate platform is divided into layers based on the N-tier architecture. It has three main layers, namely: the Client/Presentation layer, the Business Layer and the Technical Services Layers.
 
-[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/ClassDiagram2.png|ALT TEXT]]
+[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/final/ClassDiagram.png|ALT TEXT]]
 
 ###### CheckEmailActivity
 Checks if the entered email matches the known Email pattern
@@ -61,20 +63,33 @@ This activity launches a query to search for the area described by the provided 
 This fragment provides a user interface and a back-end to manage the proximity setting for users.
 ###### SeekBarPref
 Is used to track changes to the bar, so that the sharedPreferences key-value store can be updated.
+
+The figure shows how a user is notified whether they're disconnected or connected 
+[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/fianl/ConnectionSequenceDiagram.png|ALT TEXT]]
+
+The figure below shows how our search feature performs its function
+[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/fianl/SearchSequenceDiagram.png|ALT TEXT]]
+
+The figure below shows the sequence in which viewing nearby areas occurs
+[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/fianl/NearbySequenceDiagram.png|ALT TEXT]]
+
 #### Implementation View
-[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/ComponentDiagram3.png|ALT TEXT]]
+[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/fianl/ImplementationViewDiagramFianl.png|ALT TEXT]]
 
 The application features one main package and other packages are imported with the assistance of Gradle. For more information view the source code and file structure
 
 #### Deployment View
 
-[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/DeploymentDiagram2.png|ALT TEXT]]
+[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/final/DeploymentDiagram2.png|ALT TEXT]]
 
 As seen in the figure our mobile application is deployed on an Android device which then communicates with the server in order access the data.
 
 #### Process View
 The figure below shows how to achieve certain activities within the application.
 [[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/ActivityDiagram.png|ALT TEXT]]
+
+#### Scenarios
+This section is described with the help of our user stories that are listed in our project on taiga.io
 
 #### Overview of each viewpoint 
 ###### Login View
@@ -115,12 +130,3 @@ This view displays the profile details of the user who either authored a comment
 
 ###### Search Results
 This view displays all the areas that match the search string in a list view
-
-#### Scenarios
-This section is described with the help of our user stories that are listed in our project on taiga.io
-
-
-
-     
-
-

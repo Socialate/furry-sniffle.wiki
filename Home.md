@@ -3,14 +3,14 @@
 ## Software Design and Architecture Document
 
 ### What are we doing in our project?
-In this project, we are creating an android application that helps people find the best places of entertainment and restaurants, especially when they're new to the place.
+In this project, we are creating an android application that helps people find the best places of entertainment and restaurants with ease, it also allows them to added new ones.
 
 #### How the application works
-Allows users to create their own personal accounts. Users can see and search all the places of entertainment and restaurants in the area they're in, and they can choose their best option after reading the description of the place(s). The user will be given directions to the place. Users can also add a newly discovered area and upload a photo of the place with some description.
+The application allows users to create their own personal accounts. Authenticated users can see and search all the places of entertainment and restaurants in the application, and they can choose their best option after reading the description of the place(s) or see how near the place is relative to them. The user will get directions to the place by clicking the navigation button, they can also express their personal views on the visited area through liking, commenting, 'rating', or even by bookmarking the area or sharing it with others. Users can also add a newly discovered area and fill the required fields. 
 
 #### Overview of sections completed
 ###### Version 1.0
-So far we have the login, sign up and add area features. The user can create a new account, following our signup flow which will validate username so that each username is unique, then it'll allow the user to create a password if an account doesn't exist for the username. If the username exists, the user will able to login.
+So far we have the login, sign up and add area features. The user can create a new account, following our signup flow which will validate username so that each username is unique, then it'll allow the user to create a password if an account doesn't exist for the username. If the username exists, the user will able to log in.
 
 After successful login, the user will be taken to add area screen. The user will be able to upload a picture of a newly discovered area, fill in some details about it and then submit.
 
@@ -75,6 +75,46 @@ As seen in the figure our mobile application is deployed on an Android device wh
 #### Process View
 The figure below shows how to achieve certain activities within the application.
 [[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/ActivityDiagram.png|ALT TEXT]]
+
+#### Overview of each viewpoint 
+###### Login View
+This view allows users to log in with their registered email and password, or Gmail or Facebook into the application. Users who aren't registered can create an account if they don't have one already, and already registered users who don't remember their password have the option to reset their password.
+
+###### Create Account
+This view allows new users to register with any of the three provided way, namely Facebook, Gmail, or Email registration
+
+###### Email Registration
+This view validates the email provided to check if it doesn't already exist. A non-existing email address has to be provided in order for the user to be allowed to create a new account. 
+
+###### Reset Password
+This view allows the registered user to provide their email address to reset their password. As a result, an email will be sent to them with a link to provide a new password for their account.
+
+###### Main Page
+This view displays all the restaurants and entertainment areas that were added. Users have an option to add more areas, and an option to search for a particular area is also available to the user. The added areas are displayed in a list view with each area contained in a view holder, the view holder displays some of the details that were provided when the area was added and allows the user to like and view the number of likes, bookmark and share options are also available. The average 'rating' will also be displayed on the view holder if the area has been rated by one or more users. Lastly, the user can also go to edit their profile or settings or log out.  
+
+###### View Area
+This view provides detailed information about the restaurant or entertainment area. All the details provided when the area was added is displayed here. Users have an option to view the profile of the one who added the area and get directions to the area by pressing the navigation button, and they can still like the area from this viewpoint. An option is provided to select/choose how costly the area is for the user, and to comment on the area and be able to view all other comments with their number of likes and the users that uploaded them. Users can like comments and be able to delete their own if they want to. 
+
+###### Add Area
+This view allows the user to upload a picture of a restaurant or entertainment area and provide the details of all the required fields in order to successfully add the area to the application. 
+
+###### Edit Profile Page
+This view enables users to edit all their profile details and add more details about themselves. Here, each user is provided with an option to view their own bookmarked areas.
+
+###### BookMark Page
+This view displays all the bookmarked areas by the users in a list view.
+
+###### Nearby Areas Page
+This view displays all the areas within the distance the user specified in the settings
+
+###### Settings Page
+Allows user to set their preferred proximity so that they only see the areas within the specified boundary when they click on View Nearby areas
+
+###### View Profile Page
+This view displays the profile details of the user who either authored a comment or added and area. Private information is not displayed here.
+
+###### Search Results
+This view displays all the areas that match the search string in a list view
 
 #### Scenarios
 This section is described with the help of our user stories that are listed in our project on taiga.io

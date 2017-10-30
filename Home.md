@@ -65,16 +65,16 @@ This fragment provides a user interface and a back-end to manage the proximity s
 Is used to track changes to the bar, so that the sharedPreferences key-value store can be updated.
 
 The figure shows how a user is notified whether they're disconnected or connected 
-[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/fianl/Connection Sequence Diagram.png|ALT TEXT]]
+[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/final/Connection Sequence Diagram.png|ALT TEXT]]
 
 The figure below shows how our search feature performs its function
-[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/fianl/Search Sequence Diagram.png|ALT TEXT]]
+[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/final/Search Sequence Diagram.png|ALT TEXT]]
 
 The figure below shows the sequence in which viewing nearby areas occurs
-[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/fianl/Nearby Sequence Diagram.png|ALT TEXT]]
+[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/final/Nearby Sequence Diagram.png|ALT TEXT]]
 
 #### Implementation View
-[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/fianl/ImplementationView Diagram Final.png|ALT TEXT]]
+[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/final/ImplementationViewDiagram Final.png|ALT TEXT]]
 
 The application features one main package and other packages are imported with the assistance of Gradle. For more information view the source code and file structure
 

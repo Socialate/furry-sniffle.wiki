@@ -1,4 +1,4 @@
-[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/socialate.png|ALT TEXT]]
+[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/socialate.jpeg|ALT TEXT]]
 
 ## Software Design and Architecture Document
 

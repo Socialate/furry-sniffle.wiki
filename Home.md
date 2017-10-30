@@ -74,6 +74,8 @@ The figure below shows the sequence in which viewing nearby areas occurs
 [[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/final/Nearby Sequence Diagram.png|ALT TEXT]]
 
 #### Implementation View
+
+The component diagram below shows the interfaces that the firebase server provides to the application and how each class is dependent on them.  
 [[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/final/ImplementationViewDiagram Final.png|ALT TEXT]]
 
 The application features one main package and other packages are imported with the assistance of Gradle. For more information view the source code and file structure

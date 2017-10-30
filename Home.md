@@ -63,15 +63,22 @@ This activity launches a query to search for the area described by the provided 
 This fragment provides a user interface and a back-end to manage the proximity setting for users.
 ###### SeekBarPref
 Is used to track changes to the bar, so that the sharedPreferences key-value store can be updated.
+###### NearbyAreas
+aaaaa
+###### BookmarkActivity
+aaaaa
 
-The figure shows how a user is notified whether they're disconnected or connected 
+#### Connection Sequence Diagram
 [[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/final/Connection Sequence Diagram.png|ALT TEXT]]
+The figure shows how a user is notified whether they're disconnected or connected 
 
-The figure below shows how our search feature performs its function
+#### Search Sequence Diagram
 [[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/final/Search Sequence Diagram.png|ALT TEXT]]
+The figure below shows how our search feature performs its function
 
-The figure below shows the sequence in which viewing nearby areas occurs
+#### Nearby Sequence Diagram 
 [[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/final/Nearby Sequence Diagram.png|ALT TEXT]]
+The figure below shows the sequence in which viewing nearby areas occurs
 
 #### Implementation View
 
@@ -93,26 +100,26 @@ The figure below shows how to achieve certain activities within the application.
 #### Scenarios
 This section is described with the help of our user stories that are listed in our project on taiga.io
 
-#### Overview of each viewpoint 
-###### Login View
+#### Description of each viewpoint 
+###### Login Page
 This view allows users to log in with their registered email and password, or Gmail or Facebook into the application. Users who aren't registered can create an account if they don't have one already, and already registered users who don't remember their password have the option to reset their password.
 
-###### Create Account
+###### Create Account Page
 This view allows new users to register with any of the three provided way, namely Facebook, Gmail, or Email registration
 
-###### Email Registration
+###### Email Registration Page
 This view validates the email provided to check if it doesn't already exist. A non-existing email address has to be provided in order for the user to be allowed to create a new account. 
 
-###### Reset Password
+###### Reset Password Page
 This view allows the registered user to provide their email address to reset their password. As a result, an email will be sent to them with a link to provide a new password for their account.
 
 ###### Main Page
 This view displays all the restaurants and entertainment areas that were added. Users have an option to add more areas, and an option to search for a particular area is also available to the user. The added areas are displayed in a list view with each area contained in a view holder, the view holder displays some of the details that were provided when the area was added and allows the user to like and view the number of likes, bookmark and share options are also available. The average 'rating' will also be displayed on the view holder if the area has been rated by one or more users. Lastly, the user can also go to edit their profile or settings or log out.  
 
-###### View Area
+###### View-Area Page
 This view provides detailed information about the restaurant or entertainment area. All the details provided when the area was added is displayed here. Users have an option to view the profile of the one who added the area and get directions to the area by pressing the navigation button, and they can still like the area from this viewpoint. An option is provided to select/choose how costly the area is for the user, and to comment on the area and be able to view all other comments with their number of likes and the users that uploaded them. Users can like comments and be able to delete their own if they want to. 
 
-###### Add Area
+###### Add Area Page
 This view allows the user to upload a picture of a restaurant or entertainment area and provide the details of all the required fields in order to successfully add the area to the application. 
 
 ###### Edit Profile Page
@@ -130,5 +137,5 @@ Allows user to set their preferred proximity so that they only see the areas wit
 ###### View Profile Page
 This view displays the profile details of the user who either authored a comment or added and area. Private information is not displayed here.
 
-###### Search Results
+###### Search Results Page
 This view displays all the areas that match the search string in a list view

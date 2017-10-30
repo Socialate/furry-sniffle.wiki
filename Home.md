@@ -1,4 +1,4 @@
-[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/final/Class Diagram(1).png|ALT TEXT]]
+[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/final/socialate.png|ALT TEXT]]
 
 ### What are we doing in our project?
 In this project, we are creating an android application that helps people find the best places of entertainment and restaurants with ease, it also allows them to added new ones.

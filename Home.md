@@ -75,7 +75,7 @@ The figure above shows how a user is notified whether they're disconnected or co
 It is used to track changes to data connection
 
 #### Search Sequence Diagram
-The figure below shows how our search feature performs its function
+The figure below shows how the app would look for a string provided by a user in the database and then display all matching results
 [[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/final/Search Sequence Diagram.png|ALT TEXT]]
 
 #### Nearby Sequence Diagram 
@@ -89,6 +89,7 @@ aaaaaaaaaaaaaaaaaaa
 #### Implementation View
 
 The component diagram below shows the interfaces that the firebase server provides to the application and how each class in the application is dependent on them.  
+
 [[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/final/ImplementationViewDiagram Final.png|ALT TEXT]]
 
 The application features one main package and other packages are imported with the assistance of Gradle. For more information view the source code and file structure

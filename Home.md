@@ -64,25 +64,31 @@ This fragment provides a user interface and a back-end to manage the proximity s
 ###### SeekBarPref
 Is used to track changes to the bar, so that the sharedPreferences key-value store can be updated.
 ###### NearbyAreas
-aaaaa
+This activity launches a query to find all areas with the proximity provided in settings
 ###### BookmarkActivity
-aaaaa
+This activity provides the UI for users to save areas to firebase and link them to their profiles that they may view all of them anytime with ease
 
 #### Connection Sequence Diagram
+The figure above shows how a user is notified whether they're disconnected or connected
 [[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/final/Connection Sequence Diagram.png|ALT TEXT]]
-The figure shows how a user is notified whether they're disconnected or connected 
+###### Connection_Service
+It is used to track changes to data connection
 
 #### Search Sequence Diagram
-[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/final/Search Sequence Diagram.png|ALT TEXT]]
 The figure below shows how our search feature performs its function
+[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/final/Search Sequence Diagram.png|ALT TEXT]]
 
 #### Nearby Sequence Diagram 
+The figure below shows how areas within a particular proximity are found and then displayed to the user
 [[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/final/Nearby Sequence Diagram.png|ALT TEXT]]
-The figure below shows the sequence in which viewing nearby areas occurs
+###### Nearby
+aaaaaaaaaaaaaaaaaaa
+###### SharedPreferrences
+aaaaaaaaaaaaaaaaaaa
 
 #### Implementation View
 
-The component diagram below shows the interfaces that the firebase server provides to the application and how each class is dependent on them.  
+The component diagram below shows the interfaces that the firebase server provides to the application and how each class in the application is dependent on them.  
 [[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/final/ImplementationViewDiagram Final.png|ALT TEXT]]
 
 The application features one main package and other packages are imported with the assistance of Gradle. For more information view the source code and file structure

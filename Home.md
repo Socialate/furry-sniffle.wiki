@@ -1,4 +1,4 @@
-[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/Screenshot_3.png|ALT TEXT]]
+[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/socialate.png|ALT TEXT]]
 
 ## Software Design and Architecture Document
 
@@ -33,7 +33,7 @@ Our application will be described in terms of the '4+1' view model, which mainly
  
 The Socialate platform is divided into layers based on the N-tier architecture. It has three main layers, namely: the Client/Presentation layer, the Business Layer and the Technical Services Layers.
 
-[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/final/Class Diagram.png|ALT TEXT]]
+[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/final/Class Diagram(1).png|ALT TEXT]]
 
 ###### CheckEmailActivity
 Checks if the entered email matches the known Email pattern

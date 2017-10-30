@@ -33,7 +33,7 @@ Our application will be described in terms of the '4+1' view model, which mainly
  
 The Socialate platform is divided into layers based on the N-tier architecture. It has three main layers, namely: the Client/Presentation layer, the Business Layer and the Technical Services Layers.
 
-[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/final/ClassDiagram.png|ALT TEXT]]
+[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/final/Class Diagram.png|ALT TEXT]]
 
 ###### CheckEmailActivity
 Checks if the entered email matches the known Email pattern
@@ -65,22 +65,22 @@ This fragment provides a user interface and a back-end to manage the proximity s
 Is used to track changes to the bar, so that the sharedPreferences key-value store can be updated.
 
 The figure shows how a user is notified whether they're disconnected or connected 
-[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/fianl/ConnectionSequenceDiagram.png|ALT TEXT]]
+[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/fianl/Connection Sequence Diagram.png|ALT TEXT]]
 
 The figure below shows how our search feature performs its function
-[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/fianl/SearchSequenceDiagram.png|ALT TEXT]]
+[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/fianl/Search Sequence Diagram.png|ALT TEXT]]
 
 The figure below shows the sequence in which viewing nearby areas occurs
-[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/fianl/NearbySequenceDiagram.png|ALT TEXT]]
+[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/fianl/Nearby Sequence Diagram.png|ALT TEXT]]
 
 #### Implementation View
-[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/fianl/ImplementationViewDiagramFianl.png|ALT TEXT]]
+[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/fianl/ImplementationView Diagram Final.png|ALT TEXT]]
 
 The application features one main package and other packages are imported with the assistance of Gradle. For more information view the source code and file structure
 
 #### Deployment View
 
-[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/final/DeploymentDiagram2.png|ALT TEXT]]
+[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/final/Deployment Diagram 2.png|ALT TEXT]]
 
 As seen in the figure our mobile application is deployed on an Android device which then communicates with the server in order access the data.
 

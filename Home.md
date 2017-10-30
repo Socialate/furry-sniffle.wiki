@@ -81,10 +81,11 @@ The figure below shows how the app would look for a string provided by a user in
 #### Nearby Sequence Diagram 
 The figure below shows how areas within a particular proximity are found and then displayed to the user
 [[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/final/Nearby Sequence Diagram.png|ALT TEXT]]
-###### Nearby
-aaaaaaaaaaaaaaaaaaa
 ###### SharedPreferrences
-aaaaaaaaaaaaaaaaaaa
+This is a settings class that is responsible for persisting data between any class that calls it and the settings storage 
+
+###### Nearby
+Is an activity that launches a GeoFire query to find nearby areas in the database using the radius that is stored in the SharedPreferences object and displays the results with the help of ViewEntertainmentArea
 
 #### Implementation View
 

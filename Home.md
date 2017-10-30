@@ -1,6 +1,4 @@
-[[https://github.com/Socialate/furry-sniffle/blob/master/Diagrams/final/socialate.jpeg|ALT TEXT]]
-
-## Software Design and Architecture Document
+[[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/final/Class Diagram(1).png|ALT TEXT]]
 
 ### What are we doing in our project?
 In this project, we are creating an android application that helps people find the best places of entertainment and restaurants with ease, it also allows them to added new ones.

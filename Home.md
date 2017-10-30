@@ -65,6 +65,20 @@ Is used to track changes to the bar, so that the sharedPreferences key-value sto
 This activity launches a query to find all areas with the proximity provided in settings
 ###### BookmarkActivity
 This activity provides the UI for users to save areas to firebase and link them to their profiles that they may view all of them anytime with ease
+###### Sentence
+This class stores information about each sentence and consists of getters and setters that manage sentences
+###### Paragraph
+This class stores information about each paragraph and consists of getters and setters that manage paragraph
+###### Sentencecomparator
+This class compares the score of each sentence object.
+###### SentenceComparatorForSummary
+This class compares the number of each sentence object.
+###### SummaryTool
+This class contains the functions that summarize the text.
+###### Sum
+This class calls all the functions required to summarize the text.
+
+
 
 #### Connection Sequence Diagram
 The figure above shows how a user is notified whether they're disconnected or connected

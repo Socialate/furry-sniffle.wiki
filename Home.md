@@ -1,7 +1,7 @@
 [[https://raw.githubusercontent.com/Socialate/furry-sniffle/master/Diagrams/final/Screenshot_5.png|ALT TEXT]]
 
 ### What are we doing in our project?
-In this project, we are creating an android application that helps people find the best places of entertainment and restaurants with ease, it also allows them to added new ones.
+In this project, we are creating an android application that helps people find the best places of entertainment and restaurants with ease, it also allows them to add new ones.
 
 #### How the application works
 The application allows users to create their own personal accounts. Authenticated users can see and search all the places of entertainment and restaurants in the application, and they can choose their best option after reading the description of the place(s) or see how near the place is relative to them. The user will get directions to the place by clicking the navigation button, they can also express their personal views on the visited area through liking, commenting, 'rating', or even by bookmarking the area or sharing it with others. Users can also add a newly discovered area and fill the required fields. 
